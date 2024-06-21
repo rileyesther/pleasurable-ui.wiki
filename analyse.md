@@ -1,4 +1,4 @@
-# analyse fase
+![](https://github.com/Naddybs/pleasurable-ui/assets/144009698/94a5e59e-efa8-4c7a-bb5c-21f91516d092)# analyse fase
 
 
 ### Wat heb ik de vorige sprint besproken met Funda?
